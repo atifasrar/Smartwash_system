@@ -1,0 +1,6 @@
+{
+  "name": "SmartWash — Automated Washroom Hygiene & Care System",
+  "description": "Interactive judge showcase and live ESP32 operations console for SmartWash, an automated 4-in-1 washroom hygiene, odour control, floor spray, and staff alert system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
